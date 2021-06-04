@@ -1,1 +1,1 @@
-# 🥳 Welcome to the The My 💔 Lovely Intranet wiki🚀!
+# 🥳 Welcome to the The My 💔 Lovely Intranet wiki 🚀!
